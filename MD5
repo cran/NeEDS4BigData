@@ -1,6 +1,6 @@
-2898f086129e7d17dda528de166baebb *DESCRIPTION
+4b29d8d5c058924c706441be7989c772 *DESCRIPTION
 441ee240fa87f9d2ddce2e9ee5ab57a8 *LICENSE
-188e3c4541a43e110f3c22c99e2ae6b1 *NAMESPACE
+4b4e34026ecbe2ef33d19aeeccb0ad73 *NAMESPACE
 f94f6e10dd377385c6fbd3273058000a *R/ALoptimalGLMSub.R
 8a5d6428ce0b1c2303e940985f54a3ee *R/AoptimalGauLMSub.R
 baa9dbd655c6f239a148539a34608e51 *R/AoptimalMCGLMSub.R
@@ -15,7 +15,7 @@ a417fb7e5381b69a83527bf1dcdb4121 *R/modelRobustLogSub.R
 4fd70bc601dc99e39bc31d5a11593f7f *R/modelRobustPoiSub.R
 28656bb987cdbe329734a14cf9be521d *R/plot.R
 fe252ca422892de1c424e6bc0fd93d92 *R/zzz.R
-4a33e96ae658882c3ac79bf7d8b4da65 *build/partial.rdb
+ba3ca3b5497fb5953b2ee8c369c71f18 *build/partial.rdb
 2a23544b1f0fce87c2878ce3d1f9650e *data/Electric_consumption.rda
 ed20f3a954e103edb19785c3f6c30943 *data/One_million_songs.rda
 76f25ee8bc0fa531bea0a0bdd7db01f5 *data/Skin_segmentation.rda
@@ -59,7 +59,6 @@ c82d3d23b617871b2de035cfaa9e14b1 *tests/testthat/test-modelMissLinSub.R
 05ef5f72547c224845a94ab6e0c96fd5 *tests/testthat/test-modelMissPoiSub.R
 579e3b4e98e18edab5e6a4e3df982d6c *tests/testthat/test-modelRobustLinSub.R
 6ece792939af5fd526733b0fbe6ac568 *tests/testthat/test-modelRobustLogSub.R
-1d9bb1cd619318f404eb1fc31371a13e *tests/testthat/test-modelRobustPoisSub.R
+a1e3d86ff8f0ed016f58c41d42d9bbdc *tests/testthat/test-modelRobustPoiSub.R
 b3e2b33bf2636d203202d89dc1c7ab48 *tests/testthat/test-plot_AMSE.R
 84811bbc2d44193aa6a2f85c20e4ae36 *tests/testthat/test-plot_Beta.R
-8b7cbf67e23039400bd0b90ca3c7246a *tests/testthat/testthat-problems.rds

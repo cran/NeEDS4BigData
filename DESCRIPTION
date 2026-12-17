@@ -1,7 +1,7 @@
 Type: Package
 Package: NeEDS4BigData
 Title: New Experimental Design Based Subsampling Methods for Big Data
-Version: 1.0.1
+Version: 1.0.2
 Authors@R: person(given = "Amalan", family = "Mahendran", email = "amalan0595@gmail.com", role = c("aut", "cre"),comment = c(ORCID = "0000-0002-0643-9052"))
 Maintainer: Amalan Mahendran <amalan0595@gmail.com>
 Description: Subsampling methods for big data under different models and assumptions.
@@ -25,11 +25,11 @@ Encoding: UTF-8
 Language: en-GB
 LazyData: true
 LazyDataCompression: xz
-RoxygenNote: 7.3.1
 Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2
 NeedsCompilation: no
-Packaged: 2025-10-18 14:12:20 UTC; amala
+Packaged: 2026-12-16 13:23:13 UTC; amala
 Author: Amalan Mahendran [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-0643-9052>)
 Repository: CRAN
-Date/Publication: 2025-10-22 19:00:08 UTC
+Date/Publication: 2026-12-17 08:00:48 UTC
